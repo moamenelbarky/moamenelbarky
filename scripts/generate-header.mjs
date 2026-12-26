@@ -104,9 +104,9 @@ function render({ stamp, stats }) {
 async function main() {
   const solved = await leetcodeSolved();
   const stats = [
-    "☁️ AWS Solutions Architect – Associate",
-    ...(solved ? [`🧩 ${solved} LeetCode solved`] : []),
-    "🔓 Open-source contributor",
+    "AWS Solutions Architect – Associate",
+    ...(solved ? [`${solved} LeetCode solved`] : []),
+    "Open-source contributor",
   ];
   await mkdir("dynamic-svg", { recursive: true });
   await writeFile(

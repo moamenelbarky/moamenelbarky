@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- 🔄 DYNAMIC HEADER: regenerated every 6 hours by profile-update.yml -->
+<!-- DYNAMIC HEADER: regenerated every 6 hours by profile-update.yml -->
 <a href="https://github.com/moamenelbarky">
   <img
     width="100%"
     alt="Hi, I'm Moe Elbarky, Full-Stack and Cloud Software Engineer"
-    src="https://raw.githubusercontent.com/moamenelbarky/moamenelbarky/main/dynamic-svg/header.svg?v=1798287517"
+    src="https://raw.githubusercontent.com/moamenelbarky/moamenelbarky/main/dynamic-svg/header.svg?v=1798301304"
   />
 </a>
 
@@ -14,7 +14,7 @@
 <a href="https://docs.google.com/document/d/1fLEu1ZZtXWJJy3iM3cXAoq66pThVTRejoIb33-jmGLk/preview?tab=t.0">
   <img
     alt="Resume"
-    src="https://img.shields.io/badge/📄_Resume-0d1117?style=for-the-badge"
+    src="https://img.shields.io/badge/Resume-0d1117?style=for-the-badge"
   />
 </a>
 <a href="https://linkedin.com/in/moamenelbarky">
@@ -26,7 +26,7 @@
 
 </div>
 
-<!-- 🐍 CONTRIBUTION SNAKE: regenerated every 6 hours by snake.yml -->
+<!-- CONTRIBUTION SNAKE: regenerated every 6 hours by snake.yml -->
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -43,15 +43,12 @@
   />
 </picture>
 
-## 🚀 About Me
+## About Me
 
-- 💼 **Full-Stack & Cloud Software Engineer**
-- 🎓 **B.Sc. in Artificial Intelligence** at Menofia University (2024 –
-  expected 2028).
-- 🔓 **Open-source contributor** to GitLab, DSpace and more.
-- 🦊 Also active on [GitLab](https://gitlab.com/moamenelbarky).
+- **Full-Stack & Cloud Software Engineer**
+- Also active on [GitLab](https://gitlab.com/moamenelbarky).
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -114,7 +111,7 @@
 
 </div>
 
-## 🏅 Certifications
+## Certifications
 
 <!-- Synced from Credly every 6 hours by scripts/update-credly.mjs -->
 <!-- CREDLY:START -->
@@ -132,7 +129,7 @@
 </div>
 <!-- CREDLY:END -->
 
-## 🔓 Open Source
+## Open Source
 
 <div align="center">
 
@@ -156,7 +153,7 @@
 
 </div>
 
-## 🧩 Problem Solving
+## Problem Solving
 
 <div align="center">
 
@@ -188,7 +185,7 @@
 
 </div>
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <div align="center">
 
