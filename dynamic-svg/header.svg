@@ -4,79 +4,79 @@
       <stop offset="0%" stop-color="#0d1117"/>
       <stop offset="50%" stop-color="#1a1a2e"/>
       <stop offset="100%" stop-color="#16213e"/></linearGradient></defs>
-      <rect width="100%" height="100%" rx="12" fill="url(#bg)"/><circle cx="18" cy="48" r="1.5"
-      fill="#58a6ff" opacity="0.37">
-      <animate attributeName="cy" values="48;25;48"
-        dur="3.1s" repeatCount="indefinite"/></circle><circle cx="561" cy="45" r="1.4"
-      fill="#58a6ff" opacity="0.24">
-      <animate attributeName="cy" values="45;12;45"
-        dur="4.1s" repeatCount="indefinite"/></circle><circle cx="785" cy="96" r="1.6"
-      fill="#58a6ff" opacity="0.49">
-      <animate attributeName="cy" values="96;101;96"
-        dur="4.5s" repeatCount="indefinite"/></circle><circle cx="254" cy="79" r="1.2"
-      fill="#58a6ff" opacity="0.54">
-      <animate attributeName="cy" values="79;137;79"
-        dur="3.5s" repeatCount="indefinite"/></circle><circle cx="129" cy="25" r="1.3"
-      fill="#58a6ff" opacity="0.55">
-      <animate attributeName="cy" values="25;33;25"
-        dur="3.7s" repeatCount="indefinite"/></circle><circle cx="729" cy="164" r="1.4"
-      fill="#58a6ff" opacity="0.30">
-      <animate attributeName="cy" values="164;37;164"
-        dur="4.5s" repeatCount="indefinite"/></circle><circle cx="760" cy="190" r="1.1"
-      fill="#58a6ff" opacity="0.23">
-      <animate attributeName="cy" values="190;142;190"
-        dur="6.1s" repeatCount="indefinite"/></circle><circle cx="613" cy="123" r="1.5"
-      fill="#58a6ff" opacity="0.37">
-      <animate attributeName="cy" values="123;186;123"
-        dur="6.8s" repeatCount="indefinite"/></circle><circle cx="758" cy="82" r="1.8"
-      fill="#58a6ff" opacity="0.21">
-      <animate attributeName="cy" values="82;75;82"
-        dur="6.9s" repeatCount="indefinite"/></circle><circle cx="170" cy="130" r="2.0"
-      fill="#58a6ff" opacity="0.48">
-      <animate attributeName="cy" values="130;172;130"
-        dur="4.5s" repeatCount="indefinite"/></circle><circle cx="124" cy="26" r="1.4"
-      fill="#58a6ff" opacity="0.57">
-      <animate attributeName="cy" values="26;98;26"
-        dur="4.0s" repeatCount="indefinite"/></circle><circle cx="94" cy="73" r="0.8"
-      fill="#58a6ff" opacity="0.55">
-      <animate attributeName="cy" values="73;93;73"
-        dur="6.2s" repeatCount="indefinite"/></circle><circle cx="67" cy="46" r="1.4"
-      fill="#58a6ff" opacity="0.38">
-      <animate attributeName="cy" values="46;184;46"
-        dur="6.3s" repeatCount="indefinite"/></circle><circle cx="85" cy="76" r="2.2"
-      fill="#58a6ff" opacity="0.40">
-      <animate attributeName="cy" values="76;48;76"
-        dur="3.9s" repeatCount="indefinite"/></circle><circle cx="713" cy="39" r="1.5"
+      <rect width="100%" height="100%" rx="12" fill="url(#bg)"/><circle cx="517" cy="69" r="1.6"
+      fill="#58a6ff" opacity="0.52">
+      <animate attributeName="cy" values="69;36;69"
+        dur="6.9s" repeatCount="indefinite"/></circle><circle cx="707" cy="150" r="0.8"
+      fill="#58a6ff" opacity="0.34">
+      <animate attributeName="cy" values="150;40;150"
+        dur="4.7s" repeatCount="indefinite"/></circle><circle cx="112" cy="53" r="1.2"
       fill="#58a6ff" opacity="0.50">
-      <animate attributeName="cy" values="39;130;39"
-        dur="4.8s" repeatCount="indefinite"/></circle><circle cx="611" cy="117" r="1.7"
-      fill="#58a6ff" opacity="0.28">
-      <animate attributeName="cy" values="117;181;117"
-        dur="4.9s" repeatCount="indefinite"/></circle><circle cx="173" cy="34" r="1.0"
-      fill="#58a6ff" opacity="0.45">
-      <animate attributeName="cy" values="34;162;34"
-        dur="6.3s" repeatCount="indefinite"/></circle><circle cx="629" cy="76" r="2.1"
-      fill="#58a6ff" opacity="0.41">
-      <animate attributeName="cy" values="76;157;76"
-        dur="4.7s" repeatCount="indefinite"/></circle><circle cx="598" cy="85" r="1.6"
-      fill="#58a6ff" opacity="0.35">
-      <animate attributeName="cy" values="85;116;85"
-        dur="5.2s" repeatCount="indefinite"/></circle><circle cx="779" cy="111" r="2.2"
-      fill="#58a6ff" opacity="0.58">
-      <animate attributeName="cy" values="111;172;111"
-        dur="3.8s" repeatCount="indefinite"/></circle><circle cx="729" cy="187" r="1.4"
-      fill="#58a6ff" opacity="0.39">
-      <animate attributeName="cy" values="187;132;187"
-        dur="5.2s" repeatCount="indefinite"/></circle><circle cx="691" cy="175" r="1.3"
-      fill="#58a6ff" opacity="0.42">
-      <animate attributeName="cy" values="175;124;175"
-        dur="3.6s" repeatCount="indefinite"/></circle><circle cx="93" cy="42" r="1.7"
+      <animate attributeName="cy" values="53;113;53"
+        dur="3.2s" repeatCount="indefinite"/></circle><circle cx="316" cy="111" r="2.1"
+      fill="#58a6ff" opacity="0.47">
+      <animate attributeName="cy" values="111;75;111"
+        dur="4.2s" repeatCount="indefinite"/></circle><circle cx="82" cy="145" r="1.1"
+      fill="#58a6ff" opacity="0.21">
+      <animate attributeName="cy" values="145;138;145"
+        dur="3.1s" repeatCount="indefinite"/></circle><circle cx="714" cy="156" r="1.8"
       fill="#58a6ff" opacity="0.25">
-      <animate attributeName="cy" values="42;174;42"
-        dur="3.9s" repeatCount="indefinite"/></circle><circle cx="514" cy="73" r="1.2"
+      <animate attributeName="cy" values="156;152;156"
+        dur="4.8s" repeatCount="indefinite"/></circle><circle cx="493" cy="10" r="2.2"
+      fill="#58a6ff" opacity="0.53">
+      <animate attributeName="cy" values="10;161;10"
+        dur="4.3s" repeatCount="indefinite"/></circle><circle cx="336" cy="127" r="1.8"
+      fill="#58a6ff" opacity="0.58">
+      <animate attributeName="cy" values="127;82;127"
+        dur="6.1s" repeatCount="indefinite"/></circle><circle cx="423" cy="166" r="2.2"
+      fill="#58a6ff" opacity="0.48">
+      <animate attributeName="cy" values="166;73;166"
+        dur="5.3s" repeatCount="indefinite"/></circle><circle cx="292" cy="16" r="1.9"
+      fill="#58a6ff" opacity="0.50">
+      <animate attributeName="cy" values="16;70;16"
+        dur="5.6s" repeatCount="indefinite"/></circle><circle cx="464" cy="96" r="1.0"
+      fill="#58a6ff" opacity="0.44">
+      <animate attributeName="cy" values="96;108;96"
+        dur="4.5s" repeatCount="indefinite"/></circle><circle cx="464" cy="176" r="1.4"
+      fill="#58a6ff" opacity="0.44">
+      <animate attributeName="cy" values="176;116;176"
+        dur="5.5s" repeatCount="indefinite"/></circle><circle cx="610" cy="175" r="1.1"
+      fill="#58a6ff" opacity="0.47">
+      <animate attributeName="cy" values="175;130;175"
+        dur="6.4s" repeatCount="indefinite"/></circle><circle cx="96" cy="11" r="0.8"
+      fill="#58a6ff" opacity="0.59">
+      <animate attributeName="cy" values="11;49;11"
+        dur="6.8s" repeatCount="indefinite"/></circle><circle cx="788" cy="91" r="1.1"
       fill="#58a6ff" opacity="0.35">
-      <animate attributeName="cy" values="73;141;73"
-        dur="6.3s" repeatCount="indefinite"/></circle>
+      <animate attributeName="cy" values="91;57;91"
+        dur="6.5s" repeatCount="indefinite"/></circle><circle cx="478" cy="186" r="1.8"
+      fill="#58a6ff" opacity="0.28">
+      <animate attributeName="cy" values="186;119;186"
+        dur="3.8s" repeatCount="indefinite"/></circle><circle cx="274" cy="185" r="2.2"
+      fill="#58a6ff" opacity="0.21">
+      <animate attributeName="cy" values="185;184;185"
+        dur="5.1s" repeatCount="indefinite"/></circle><circle cx="23" cy="129" r="2.1"
+      fill="#58a6ff" opacity="0.55">
+      <animate attributeName="cy" values="129;53;129"
+        dur="6.9s" repeatCount="indefinite"/></circle><circle cx="180" cy="159" r="0.9"
+      fill="#58a6ff" opacity="0.40">
+      <animate attributeName="cy" values="159;133;159"
+        dur="6.9s" repeatCount="indefinite"/></circle><circle cx="571" cy="55" r="2.0"
+      fill="#58a6ff" opacity="0.26">
+      <animate attributeName="cy" values="55;75;55"
+        dur="3.3s" repeatCount="indefinite"/></circle><circle cx="261" cy="35" r="1.5"
+      fill="#58a6ff" opacity="0.42">
+      <animate attributeName="cy" values="35;42;35"
+        dur="5.5s" repeatCount="indefinite"/></circle><circle cx="121" cy="125" r="2.1"
+      fill="#58a6ff" opacity="0.28">
+      <animate attributeName="cy" values="125;181;125"
+        dur="3.9s" repeatCount="indefinite"/></circle><circle cx="196" cy="121" r="2.1"
+      fill="#58a6ff" opacity="0.50">
+      <animate attributeName="cy" values="121;54;121"
+        dur="5.6s" repeatCount="indefinite"/></circle><circle cx="194" cy="167" r="2.1"
+      fill="#58a6ff" opacity="0.21">
+      <animate attributeName="cy" values="167;113;167"
+        dur="5.2s" repeatCount="indefinite"/></circle>
   <text x="400" y="68" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial"
     font-size="34" font-weight="700" fill="#ffffff">Hi, I&apos;m Moe Elbarky<animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
   </text>
@@ -85,5 +85,5 @@
   <text x="400" y="146" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial"
     font-size="15" fill="#58a6ff">AWS Solutions Architect – Associate   •   225 LeetCode solved   •   Open-source contributor</text>
   <text x="786" y="188" text-anchor="end" font-family="Segoe UI, Ubuntu, Arial"
-    font-size="10" fill="#8b949e" opacity="0.6">updated 30 Dec 2026, 00:59 (Cairo)</text>
+    font-size="10" fill="#8b949e" opacity="0.6">updated 30 Dec 2026, 06:40 (Cairo)</text>
 </svg>
